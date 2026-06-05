@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php /Users/Kumar/Herd/notepad/artisan --version)",
+      "Bash(php /Users/Kumar/Herd/notepad/artisan route:list --except-vendor)",
+      "Bash(php *)",
+      "Bash(vendor/bin/pint *)",
+      "Bash(mcp__laravel-boost__search-docs queries=[\"inertia v3 form component react\", \"inertia react form useform\", \"inertia v3 Form component action method\"])",
+      "mcp__laravel-boost__get-absolute-url",
+      "mcp__laravel-boost__application-info"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "laravel-boost"
+  ]
+}
